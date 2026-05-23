@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stay & Dine — Rooms</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-container">
+    <header class="header">
+      <a href="#" class="brand">
+        <span class="brand-icon">S</span>
+        <span>
+          <span class="brand-title">Stay & Dine</span></br>
+          <span class="brand-subtitle">Comfort Stays, Great Meals</span>
+        </span>
+      </a>
+
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li class="active"><a href="index.html">Rooms</a></li>
+          <li><a href="#">Hotels</a></li>
+          <li><a href="#">Restaurants</a></li>
+          <li><a href="#">Offers</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#">EN</a>
+        <a href="#">Login</a>
+        <button class="signup">Sign Up</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="breadcrumb">Home <span>›</span> Rooms</p>
+        <h1 class="hero-title">Explore luxury stays tailored for every journey.</h1>
+        <p class="hero-copy">Choose from our wide range of comfortable and luxury rooms with premium amenities, flexible dates, and easy booking.</p>
+      </div>
+    </section>
+
+    <form id="searchForm" class="search-card">
+      <div class="field">
+        <label for="location">Location</label>
+        <input id="location" name="location" type="text" placeholder="Where are you going?" />
+      </div>
+      <div class="field">
+        <label for="checkin">Check-in</label>
+        <input id="checkin" name="checkin" type="date" />
+      </div>
+      <div class="field">
+        <label for="checkout">Check-out</label>
+        <input id="checkout" name="checkout" type="date" />
+      </div>
+      <div class="field">
+        <label for="guests">Guests & Rooms</label>
+        <select id="guests" name="guests">
+          <option value="2 Guests, 1 Room">2 Guests, 1 Room</option>
+          <option value="1 Guest, 1 Room">1 Guest, 1 Room</option>
+          <option value="2 Guests, 2 Rooms">2 Guests, 2 Rooms</option>
+          <option value="4 Guests, 1 Room">4 Guests, 1 Room</option>
+        </select>
+      </div>
+      <button type="submit" class="search-button">Search</button>
+    </form>
+
+    <main class="main-grid">
+      <aside class="sidebar">
+        <div class="filter-block">
+          <h2>Filters</h2>
+        </div>
+
+        <section class="filter-block">
+          <label for="priceRange">Price Range</label>
+          <input id="priceRange" type="range" min="1000" max="20000" step="500" value="20000" />
+          <p class="price-value" id="priceValue">Up to ₹20,000</p>
+        </section>
+
+        <section class="filter-block">
+          <label>Room Type</label>
+          <div class="checkbox-group">
+            <label class="filter-control"><input type="checkbox" name="roomType" value="Standard" /> <span class="checkbox-label">Standard</span></label>
+            <label class="filter-control"><input type="checkbox" name="roomType" value="Deluxe" /> <span class="checkbox-label">Deluxe</span></label>
+            <label class="filter-control"><input type="checkbox" name="roomType" value="Premium" /> <span class="checkbox-label">Premium</span></label>
+            <label class="filter-control"><input type="checkbox" name="roomType" value="Suite" /> <span class="checkbox-label">Suite</span></label>
+          </div>
+        </section>
+
+        <section class="filter-block">
+          <label>Amenities</label>
+          <div class="checkbox-group">
+            <label class="filter-control"><input type="checkbox" name="amenity" value="Free WiFi" /> <span class="checkbox-label">Free WiFi</span></label>
+            <label class="filter-control"><input type="checkbox" name="amenity" value="AC" /> <span class="checkbox-label">AC</span></label>
+            <label class="filter-control"><input type="checkbox" name="amenity" value="Breakfast" /> <span class="checkbox-label">Breakfast Included</span></label>
+            <label class="filter-control"><input type="checkbox" name="amenity" value="Swimming Pool" /> <span class="checkbox-label">Swimming Pool</span></label>
+            <label class="filter-control"><input type="checkbox" name="amenity" value="TV" /> <span class="checkbox-label">TV</span></label>
+            <label class="filter-control"><input type="checkbox" name="amenity" value="Balcony" /> <span class="checkbox-label">Balcony</span></label>
+          </div>
+        </section>
+
+        <button id="clearFilters" class="clear-button" type="button">Clear Filters</button>
+      </aside>
+
+      <section class="rooms-panel">
+        <div class="rooms-header">
+          <div>
+            <h2>Available Rooms</h2>
+            <p id="searchMessage">Showing rooms for Any destination · Any date to Any date · 2 Guests</p>
+          </div>
+        </div>
+
+        <div class="rooms-grid">
+          <article class="room-card" data-type="Deluxe" data-amenities="Free WiFi,Breakfast,TV" data-price="2499" data-guests="2">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="Deluxe Room" />
+            <div class="room-details">
+              <div>
+                <h3 class="room-title">Deluxe Room</h3>
+                <div class="room-meta">
+                  <span>2 Guests</span>
+                  <span>1 King Bed</span>
+                  <span>300 sq.ft</span>
+                </div>
+                <div class="room-specs">
+                  <div class="room-feature">Free WiFi</div>
+                  <div class="room-feature">Breakfast</div>
+                  <div class="room-feature">TV</div>
+                </div>
+              </div>
+              <div class="room-price">
+                <div><strong>₹2,499</strong> <small>/ night</small></div>
+                <button class="book-btn">Book Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card" data-type="Premium" data-amenities="Free WiFi,Breakfast,Balcony" data-price="4999" data-guests="2">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Premium Room" />
+            <div class="room-details">
+              <div>
+                <h3 class="room-title">Premium Room</h3>
+                <div class="room-meta">
+                  <span>2 Guests</span>
+                  <span>1 King Bed</span>
+                  <span>380 sq.ft</span>
+                </div>
+                <div class="room-specs">
+                  <div class="room-feature">Free WiFi</div>
+                  <div class="room-feature">Breakfast</div>
+                  <div class="room-feature">Balcony</div>
+                </div>
+              </div>
+              <div class="room-price">
+                <div><strong>₹4,999</strong> <small>/ night</small></div>
+                <button class="book-btn">Book Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card" data-type="Suite" data-amenities="Free WiFi,Breakfast,Living Room" data-price="7999" data-guests="2">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80" alt="Executive Suite" />
+            <div class="room-details">
+              <div>
+                <h3 class="room-title">Executive Suite</h3>
+                <div class="room-meta">
+                  <span>2 Guests</span>
+                  <span>1 King Bed</span>
+                  <span>480 sq.ft</span>
+                </div>
+                <div class="room-specs">
+                  <div class="room-feature">Free WiFi</div>
+                  <div class="room-feature">Breakfast</div>
+                  <div class="room-feature">Living Room</div>
+                </div>
+              </div>
+              <div class="room-price">
+                <div><strong>₹7,999</strong> <small>/ night</small></div>
+                <button class="book-btn">Book Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card" data-type="Suite" data-amenities="Free WiFi,Breakfast,Balcony" data-price="9999" data-guests="4">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="Family Suite" />
+            <div class="room-details">
+              <div>
+                <h3 class="room-title">Family Suite</h3>
+                <div class="room-meta">
+                  <span>4 Guests</span>
+                  <span>2 King Bed</span>
+                  <span>600 sq.ft</span>
+                </div>
+                <div class="room-specs">
+                  <div class="room-feature">Free WiFi</div>
+                  <div class="room-feature">Breakfast</div>
+                  <div class="room-feature">2 Bathrooms</div>
+                </div>
+              </div>
+              <div class="room-price">
+                <div><strong>₹9,999</strong> <small>/ night</small></div>
+                <button class="book-btn">Book Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <nav class="pagination" aria-label="Room pages">
+          <button class="page-item page-prev" type="button" aria-label="Previous page">‹</button>
+          <button class="page-item active" type="button">1</button>
+          <button class="page-item" type="button">2</button>
+          <button class="page-item" type="button">3</button>
+          <button class="page-item" type="button">4</button>
+          <span class="page-dots">...</span>
+          <button class="page-item" type="button">10</button>
+          <button class="page-item page-next" type="button" aria-label="Next page">›</button>
+        </nav>
+
+        <div id="noResults" class="no-results" style="display:none;">
+          <p>No rooms match the selected filters right now.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
